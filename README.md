@@ -1,0 +1,34 @@
+# LingTing
+
+LingTing is a macOS menu bar app that records a conversation, transcribes both
+sides, and keeps your notes next to the transcript.
+
+This repository is where LingTing's users report problems and ask for changes,
+and where the app downloads its speech model. The app's source code is not
+here.
+
+## Feedback
+
+[Open an issue](https://github.com/maxlumo/LingTing-app/issues/new) and say
+what you did, what happened and what you expected, with your LingTing version
+and macOS version. In LingTing, **Help > Send Feedback…** opens that page with
+the versions filled in.
+
+Issues here are public. Leave out recordings, transcripts and anything else you
+would not want others to read.
+
+## Model files
+
+LingTing downloads its model package from this repository's releases the
+first time the built-in transcription engine is used, and checks it; there is
+nothing to download by hand. The package carries the licenses and notices of
+the models in it.
+
+---
+
+LingTing 是一个 macOS 菜单栏应用：录下一场对话，转写双方的发言，并把你的笔记放在转写旁边。
+
+这个仓库用来收集使用反馈，并存放应用下载的语音模型；应用的源代码不在这里。
+
+- 反馈：[新建 issue](https://github.com/maxlumo/LingTing-app/issues/new)，写明你做了什么、出现了什么、你期望什么，以及 LingTing 和 macOS 的版本（在 LingTing 里点“帮助 > 发送反馈…”会打开这个页面并填好版本）。issue 是公开的，请不要附上录音、转写或其他不想公开的内容。
+- 模型：内置转写引擎首次使用时，应用会从本仓库的 release 自动下载模型包并校验，不需要手动下载。模型的许可与来源声明随包附带。
