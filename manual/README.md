@@ -1,8 +1,8 @@
 # LingTing user manual / 使用手册
 
-> **Which version this describes (2026-12-18).** LingTing 0.1.0 (512). That version is waiting for Apple's review for the Mac App Store and is not on the store yet. The direct download today is 0.1.0 (479): it has what is described here except the **Open LingTing at login** switch in the welcome window, chat apps being watched by default in **Settings > Automation**, captions following the Mac's language on a new install, and **Help > Privacy Policy**.
+> **Which version this describes (2026-12-21).** LingTing 0.1.1 (513), the direct download on the [releases page](https://github.com/maxlumo/LingTing-app/releases). The Mac App Store version is waiting for Apple's review and is not on the store yet.
 >
-> **这份手册对应的版本（2026-12-18）。** LingTing 0.1.0 (512)。这个版本正在等 Apple 审核，还没有在 Mac App Store 上架。目前的直接下载版是 0.1.0 (479)：这里写到的它都有，除了欢迎窗口里的 **登录时打开 LingTing** 开关、**设置 > 自动化** 里默认监视聊天软件、新安装时字幕跟随 Mac 的语言，以及 **帮助 > 隐私政策**。
+> **这份手册对应的版本（2026-12-21）。** LingTing 0.1.1 (513)，即 [releases 页](https://github.com/maxlumo/LingTing-app/releases) 上的直接下载版。Mac App Store 的版本正在等 Apple 审核，还没有上架。
 
 LingTing is a macOS menu bar app that records a meeting, both sides in their own files, transcribes it and keeps your notes next to the transcript. This manual is in English (`en/`) and Simplified Chinese (`zh-Hans/`); each page has the same file name in both. Pictures are in `images/en/` and `images/zh-Hans/`.
 

@@ -9,7 +9,7 @@ here.
 
 ## Download
 
-[LingTing 0.1.0 (479)](https://github.com/maxlumo/LingTing-app/releases/tag/v0.1.0-479),
+[LingTing 0.1.1 (513)](https://github.com/maxlumo/LingTing-app/releases/tag/v0.1.1-513),
 for macOS 15 or later on Apple silicon: open the dmg and drag LingTing to
 Applications. It is signed with a Developer ID and notarized by Apple.
 
@@ -44,7 +44,7 @@ LingTing 是一个 macOS 菜单栏应用：录下一场对话，转写双方的�
 
 这个仓库用来收集使用反馈，并存放应用下载的语音模型；应用的源代码不在这里。
 
-- 下载：[LingTing 0.1.0 (479)](https://github.com/maxlumo/LingTing-app/releases/tag/v0.1.0-479)，macOS 15 及以上、Apple 芯片；打开 dmg，把 LingTing 拖进“应用程序”。已用 Developer ID 签名并经 Apple 公证。
+- 下载：[LingTing 0.1.1 (513)](https://github.com/maxlumo/LingTing-app/releases/tag/v0.1.1-513)，macOS 15 及以上、Apple 芯片；打开 dmg，把 LingTing 拖进“应用程序”。已用 Developer ID 签名并经 Apple 公证。
 - 使用手册：[manual/README.md](manual/README.md)（英文与简体中文）。
 - 隐私政策：[PRIVACY.md](PRIVACY.md)。
 - 反馈：[新建 issue](https://github.com/maxlumo/LingTing-app/issues/new)，写明你做了什么、出现了什么、你期望什么，以及 LingTing 和 macOS 的版本（在 LingTing 里点“帮助 > 发送反馈…”会打开这个页面并填好版本）。issue 是公开的，请不要附上录音、转写或其他不想公开的内容。
