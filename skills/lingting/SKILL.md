@@ -88,6 +88,40 @@ but never write into its folder. If one has had no `endedAt` for hours,
 it may be a recording cut off by a crash: tell the user to open
 LingTing, which recovers it.
 
+## With the user's mail and calendar
+
+LingTing has meetings only. When the user asks about their work ("what
+matters most today?", "what should I know before my next meeting?",
+"the customer asks when we launch, what do I answer?"), the meetings are
+one source of three: use the mail and calendar tools you already have
+(an MCP server, a CLI, an app's API) for the other two. LingTing reads
+no mail or calendar and gives you no tool for them.
+
+- **Join them by time, then by what was said.** A calendar event's time
+  finds the recordings around it ("Recordings in a time range", above).
+  LingTing does not record who attended: `meta.json` has no attendees and
+  a transcript says Me and Them. So look for the person or project in
+  those recordings' text (title and tags when the user named or tagged
+  them; LingTing's own title is the app's name and the time; notes,
+  minutes, then transcripts). A name or project in a mail finds the
+  meetings that mention it the same way. When nothing matches, say that
+  LingTing doesn't record attendees.
+- **Give every fact with its source and date**: the recording's title,
+  date and the time in it (`[12:34]`), the mail's sender and date, the
+  event's time. Set them side by side by date; where they disagree (a
+  meeting moved a date a mail still has, or a later mail changed what a
+  meeting decided), give both and say which is newer; don't settle it
+  for the user.
+- **What matters most today**: today's events from the calendar; for
+  each, the latest meetings about the same people or project and their
+  open action items and questions; mails from those people since then.
+- **Before the next meeting**: the next event; what was decided and left
+  open in the meetings about its people or project; what they wrote
+  since.
+- **No mail or calendar tool**: say so, answer from the meetings alone,
+  and name what you could not check. Never guess what a mail or an event
+  says.
+
 ## Editing (a version newer than 0.1.1)
 
 You may edit these, and nothing else:
