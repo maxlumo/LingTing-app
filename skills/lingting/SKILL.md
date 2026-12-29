@@ -1,6 +1,6 @@
 ---
 name: lingting
-description: Read and edit the meetings LingTing recorded on this Mac — list and search recordings, read a transcript, notes or minutes, and (a LingTing version newer than 0.1.1) change a recording's title or tags, add to its notes, write or edit its minutes, or correct its transcript. Use when the user asks about a recorded meeting (what was said, decisions, follow-ups) or wants a recording renamed, tagged, annotated, summarised or corrected. Plain shell commands on plain files; needs no extra tool. Never deletes, never writes into a recording being made, never touches the audio.
+description: Read and edit the meetings LingTing recorded on this Mac — list and search recordings, read a transcript, notes or minutes, and (LingTing 0.2.0 or later) change a recording's title or tags, add to its notes, write or edit its minutes, or correct its transcript. Use when the user asks about a recorded meeting (what was said, decisions, follow-ups) or wants a recording renamed, tagged, annotated, summarised or corrected. Plain shell commands on plain files; needs no extra tool. Never deletes, never writes into a recording being made, never touches the audio.
 ---
 
 # LingTing's recordings
@@ -8,25 +8,22 @@ description: Read and edit the meetings LingTing recorded on this Mac — list a
 LingTing is a macOS app that records meetings. Each recording is a folder
 of ordinary files in the user's recordings folder (the library): the
 audio, `meta.json` (title, times, tags, marks), the transcript, the user's
-notes and the minutes. You read them with plain commands and, with a LingTing
-version newer than 0.1.1, you edit four of them directly: LingTing notices
-the change, its open window shows it, and it never writes its own version
-over what you wrote on its own (only the user can have it replace an
-edited file, below).
+notes and the minutes. You read them with plain commands, and you edit four of them
+directly: LingTing notices the change, its open window shows it, and it
+never writes its own version over what you wrote on its own (only the
+user can have it replace an edited file, below).
 
 ## Before you start
 
-- **Which version.** Reading works with every LingTing version. Editing
-  needs a version newer than **0.1.1**; 0.1.1 and older can write their
-  own version over an edited file. As of 2026-12-29 no newer version has
-  been released. Read the installed version with:
+- **Which version.** Editing needs LingTing **0.2.0** or later; reading
+  works with every version. Read the installed version with:
 
   ```sh
   plutil -extract CFBundleShortVersionString raw /Applications/LingTing.app/Contents/Info.plist
   ```
 
-  At 0.1.1 or below, only read; tell the user that editing needs a newer
-  LingTing. If LingTing is not in `/Applications`, ask the user where it
+  With an older one, only read, and tell the user that editing needs a
+  newer LingTing. If LingTing is not in `/Applications`, ask the user where it
   is.
 - **Which folder.** LingTing downloaded from GitHub keeps the library in
   `~/Documents/LingTing` unless the user chose another (Settings >
@@ -122,7 +119,7 @@ no mail or calendar and gives you no tool for them.
   and name what you could not check. Never guess what a mail or an event
   says.
 
-## Editing (a version newer than 0.1.1)
+## Editing
 
 You may edit these, and nothing else:
 

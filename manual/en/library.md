@@ -53,6 +53,6 @@ The library is a folder of ordinary files, which you choose in **Settings > Stor
   ai/                        LingTing's records of the polish, minutes and chat
 ```
 
-Files appear as you make them; a recording without notes has no `notes.md`. `transcription.md`, `transcription.polished.md`, `minutes.md` and `chat.md` are for reading: LingTing makes them from `transcripts/` and `ai/` and makes them again when those change, so editing one of them changes nothing in the app and may be overwritten. **Folder structure** and **File names** in Settings > Storage change how folders and files are named.
+Files appear as you make them; a recording without notes has no `notes.md`. You, or an AI agent, may edit a recording's title and tags in `meta.json`, `notes.md`, `minutes.md` and `transcription.md`: the open window shows the change, and LingTing doesn't write its own version over an edited `minutes.md` or `transcription.md` until you have LingTing make new minutes or a new transcript (see [AI agents](agents.md)). `transcription.polished.md` and `chat.md` are for reading: LingTing makes them again from `ai/`, so editing them changes nothing in the app and may be overwritten. **Folder structure** and **File names** in Settings > Storage change how folders and files are named.
 
 ![The library](../images/en/window-library.png)

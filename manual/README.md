@@ -1,8 +1,8 @@
 # LingTing user manual / 使用手册
 
-> **Which version this describes (2026-12-21).** LingTing 0.1.1 (513), the direct download on the [releases page](https://github.com/maxlumo/LingTing-app/releases). The Mac App Store version is waiting for Apple's review and is not on the store yet.
+> **Which version this describes (2026-12-29).** LingTing 0.2.0 (601), the direct download on the [releases page](https://github.com/maxlumo/LingTing-app/releases). The Mac App Store version (0.1.0, waiting for Apple's review, not on the store yet) does not have what the [AI agents](en/agents.md) and [Library](en/library.md) pages say about editing a recording's files.
 >
-> **这份手册对应的版本（2026-12-21）。** LingTing 0.1.1 (513)，即 [releases 页](https://github.com/maxlumo/LingTing-app/releases) 上的直接下载版。Mac App Store 的版本正在等 Apple 审核，还没有上架。
+> **这份手册对应的版本（2026-12-29）。** LingTing 0.2.0 (601)，即 [releases 页](https://github.com/maxlumo/LingTing-app/releases) 上的直接下载版。Mac App Store 的版本（0.1.0，正在等 Apple 审核，还没有上架）没有 [AI agent](zh-Hans/agents.md) 与[资料库](zh-Hans/library.md)两页里说的“直接改录音的文件”。
 
 LingTing is a macOS menu bar app that records a meeting, both sides in their own files, transcribes it and keeps your notes next to the transcript. This manual is in English (`en/`) and Simplified Chinese (`zh-Hans/`); each page has the same file name in both. Pictures are in `images/en/` and `images/zh-Hans/`.
 
@@ -17,7 +17,7 @@ LingTing 是一个 macOS 菜单栏应用：把一场会议的双方分别录成�
 | After recording / 录完之后 | [en/after-recording.md](en/after-recording.md) | [zh-Hans/after-recording.md](zh-Hans/after-recording.md) | Playing, the transcript, Polish, Summary, Chat, failures. 回放、转写、润色、摘要、聊天、出错时。 |
 | Notes / 笔记 | [en/notes.md](en/notes.md) | [zh-Hans/notes.md](zh-Hans/notes.md) | Writing notes while and after recording, formatting, images. 录音时和录完后记笔记、格式、图片。 |
 | Library / 资料库 | [en/library.md](en/library.md) | [zh-Hans/library.md](zh-Hans/library.md) | The sidebar, search, tags, merging, deleting and restoring, the files on disk. 侧栏、搜索、标签、合并、删除与恢复、磁盘上的文件。 |
-| AI agents / AI agent | [en/agents.md](en/agents.md) | [zh-Hans/agents.md](zh-Hans/agents.md) | What an agent can read, the skill, where what it reads goes. agent 能读什么，skill，它读到的内容去了哪里。 |
+| AI agents / AI agent | [en/agents.md](en/agents.md) | [zh-Hans/agents.md](zh-Hans/agents.md) | What an agent can read and change, the skill, where what it reads goes. agent 能读什么、改什么，skill，它读到的内容去了哪里。 |
 | AI services / AI 服务 | [en/ai-services.md](en/ai-services.md) | [zh-Hans/ai-services.md](zh-Hans/ai-services.md) | Providers and keys, what is sent, usage. 服务商与密钥、发出去的是什么、用量。 |
 | Keyboard shortcuts and links / 快捷键与链接 | [en/shortcuts-and-links.md](en/shortcuts-and-links.md) | [zh-Hans/shortcuts-and-links.md](zh-Hans/shortcuts-and-links.md) | Global shortcuts and the ten `lingting://` links. 全局快捷键与十个 `lingting://` 链接。 |
 | Settings / 设置 | [en/settings.md](en/settings.md) | [zh-Hans/settings.md](zh-Hans/settings.md) | Every tab of Settings, item by item. 设置的每一页，逐项说明。 |

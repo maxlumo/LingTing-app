@@ -2,7 +2,11 @@
 
 你的录音都是普通文件，所以 Mac 上的 AI agent（Claude Code、Codex 之类）可以直接读：列出你的会议、搜索、读转写、你的笔记或纪要，并回答关于它们的问题。
 
-用 LingTing 0.1.1 时，agent 只读。`transcription.md` 和 `minutes.md` 是 LingTing 自己生成的，还会重新生成，所以改它们不会改到 app 里的内容，而且可能被覆盖（见[资料库](library.md)）。skill 也是这样告诉 agent 的。
+LingTing 0.2.0 及以后的版本里，agent 还可以直接改四样东西：录音的标题和标签、笔记、纪要、转写。没有纪要的录音，它也可以写一份。开着的窗口几秒内就会显示改动，LingTing 不会拿自己的版本盖掉 agent 改过的文件。只有你自己能替换它：点 **生成纪要** 或 **重新生成** 会替换改过的纪要，点 **转写** 或 **重新转写** 会替换改过的转写，都不另行提示。改过的转写按“一个人说的一段”显示，不再细到每一句。你正在写笔记、agent 同时改了笔记时，两边的内容都会留下。录音文件夹在网络盘或 iCloud 里时，窗口可能要等你把 LingTing 切到前台才更新。
+
+skill 告诉 agent 只改这四样、不要删除任何东西、不要碰还在录的录音。agent 拥有你给它的文件权限，所以 LingTing 拦不住它不照做。LingTing 自己能保证的是：除了上面你自己要求的那几种情况，它不会盖掉 agent 写的内容。
+
+Mac App Store 的版本暂时还没有这些：在那里 agent 只读。
 
 ## 把 skill 给你的 agent
 
@@ -11,7 +15,7 @@ LingTing 的 skill 教 agent 怎样做这些事：[skills/lingting](https://gith
 - Claude Code：`~/.claude/skills/lingting/`
 - Codex：`~/.agents/skills/lingting/`
 
-LingTing 0.1.1 在录音文件夹根目录写的那份 `AGENTS.md` 讲的是一个 `lingting` 命令行工具，下载版里并没有它，所以请把 skill 交给你的 agent。
+没有 skill 功能的 agent，可以读录音文件夹根目录里的 `AGENTS.md`，那是一个简短的版本，由 LingTing 0.2.0 及以后的版本写在那里。
 
 ## 它读到的内容去了哪里
 

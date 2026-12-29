@@ -53,6 +53,6 @@
   ai/                        LingTing 对润色、纪要和聊天的记录
 ```
 
-文件在你用到时才出现；没写过笔记的录音就没有 `notes.md`。`transcription.md`、`transcription.polished.md`、`minutes.md` 和 `chat.md` 是给人读的：LingTing 从 `transcripts/` 和 `ai/` 生成它们，那些记录变了就重新生成，所以改这几个文件不会改到 app 里的内容，而且可能被覆盖。“设置 > 存储”里的 **文件夹结构** 和 **文件名** 决定文件夹和文件怎样命名。
+文件在你用到时才出现；没写过笔记的录音就没有 `notes.md`。你或 AI agent 可以改 `meta.json` 里的标题和标签、`notes.md`、`minutes.md` 和 `transcription.md`：开着的窗口会显示改动；改过的 `minutes.md` 或 `transcription.md`，LingTing 不会拿自己的版本盖掉，直到你让 LingTing 重新生成纪要或转写（见 [AI agent](agents.md)）。`transcription.polished.md` 和 `chat.md` 是给人读的：LingTing 从 `ai/` 重新生成它们，所以改它们不会改到 app 里的内容，而且可能被覆盖。“设置 > 存储”里的 **文件夹结构** 和 **文件名** 决定文件夹和文件怎样命名。
 
 ![资料库](../images/zh-Hans/window-library.png)
