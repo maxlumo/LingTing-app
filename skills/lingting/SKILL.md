@@ -59,11 +59,25 @@ recording in LingTing. Folders whose names start with a dot (`.Deleted/`,
 | Task | Command |
 |---|---|
 | List recordings, newest first: start, id, title, file | `find "$LIB" -name meta.json -not -path '*/.*' -exec jq -r '[.startedAt, .id, .title, input_filename] \| @tsv' {} + \| sort -r` |
+| The most recent recordings | `find "$LIB" -name meta.json -not -path '*/.*' -exec jq -r '[.startedAt, .id, .title, input_filename] \| @tsv' {} + \| sort -r \| head -n 20` |
+| Recordings in a time range, oldest first: start, title, tags, file | `find "$LIB" -name meta.json -not -path '*/.*' -exec jq -r --arg from '<from>' --arg to '<to>' 'select(.startedAt >= $from and .startedAt < $to) \| [.startedAt, .title, (.tags \| join(",")), input_filename] \| @tsv' {} + \| sort` |
 | One recording's id, title, start, end, tags | `jq '{id, title, startedAt, endedAt, tags}' "<folder>/meta.json"` |
 | Search titles, tags, notes, minutes and transcripts | `grep -rli --include='*.md' --include=meta.json --exclude=AGENTS.md '<words>' "$LIB" --exclude-dir='.*'` |
+| Search the minutes only | `grep -rli --include=minutes.md '<words>' "$LIB" --exclude-dir='.*'` |
+| Find words in one transcript, with the turn line (who, when) | `awk -v w='<words>' '/^\*\*.+\*\* · [0-9:]+$/ { turn = $0 } index($0, w) { print turn; print }' "<folder>/transcription.md"` |
 | Read the transcript (who said what, with times) | `cat "<folder>/transcription.md"` |
 | Read the user's notes | `cat "<folder>/notes.md"` |
 | Read the minutes | `cat "<folder>/minutes.md"` |
+
+**In a large library, read little.** List the latest with the 20-line
+command, not the whole list. For a meeting "two months ago", list that
+time range: `<from>` and `<to>` are dates (`2026-10-20`), compared with
+`startedAt`, which is UTC, so widen the range by a day. Read the minutes,
+if there are any, before a transcript: they are a few KB, a transcript is
+tens. Then find the words in the transcript, with who said them and when,
+instead of reading all of it. A meeting without minutes, or whose minutes
+don't mention what you are looking for, needs its transcript: search it
+for the words first, and read it whole only when you have none.
 
 A file is there only once it has something in it: no notes, no
 `notes.md`. `jq` is part of macOS 15 and later; `plutil -extract title raw
