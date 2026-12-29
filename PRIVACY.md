@@ -1,6 +1,6 @@
 # LingTing Privacy Policy
 
-Last updated: 2026-12-17
+Last updated: 2026-12-29
 
 LingTing is a macOS app that records a meeting, transcribes it and keeps
 your notes next to the transcript. It has no account and no server of its
@@ -41,6 +41,11 @@ own. This page says what stays on your Mac and what leaves it.
   in your browser, filled in with your macOS version, LingTing's version
   and your Mac's chip, which you can delete. Nothing is sent until you
   submit it there; what you submit is public.
+- **AI agents you run yourself.** Your recordings folder holds ordinary
+  files, so an AI agent you run on your Mac (for example with the
+  `lingting` skill from this repository) can read them. What it reads
+  may be sent to the AI service that agent uses, under that service's
+  terms. LingTing does not start an agent and sends nothing to one.
 
 ## What LingTing does not do
 
@@ -67,7 +72,7 @@ public. Questions: https://github.com/maxlumo/LingTing-app/issues
 
 # LingTing 隐私政策
 
-最后更新：2026-12-17
+最后更新：2026-12-29
 
 LingTing 是一个 macOS 应用：录下一场会议，转写成文字，并把你的笔记放在转写旁边。它没有账号，也没有自己的服务器。下面说明哪些留在你的 Mac 上，哪些会离开。
 
@@ -83,6 +88,7 @@ LingTing 是一个 macOS 应用：录下一场会议，转写成文字，并把�
 - **下载**：内置转写引擎的模型文件在你选择下载时从 GitHub 获取。使用 macOS 自带的语音识别时，macOS 会在需要时从 Apple 下载它的语音模型。和任何下载一样，这些请求会让对方看到你的 IP 地址；其中不含你的录音或文字。
 - **模型列表**：LingTing 会向你配置的服务请求它的模型列表。这个请求和发给该服务的每个请求一样带着你的密钥，不含你的录音或文字。
 - **反馈**：“帮助 > 发送反馈…”会在浏览器里打开 GitHub 的新建 issue 页面，并预先填好你的 macOS 版本、LingTing 的版本和 Mac 的芯片型号，你可以删掉。在你提交之前什么都不会发送；提交的内容是公开的。
+- **你自己运行的 AI agent**：录音文件夹里是普通文件，你在这台 Mac 上运行的 AI agent（例如装了本仓库的 `lingting` skill）可以读取它们。它读到的内容可能会发给那个 agent 所用的 AI 服务，适用那个服务的条款。LingTing 不会启动 agent，也不向 agent 发送任何东西。
 
 ## LingTing 不做的事
 
